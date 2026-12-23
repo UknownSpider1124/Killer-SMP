@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d12">
+  <title>Technology — AeroShield</title>
+  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body data-page="technology">
+  <div id="site-header"></div>
+  <main class="shell inner-page">
+    <div class="page-intro reveal"><div class="eyebrow"><span class="mini-line"></span> SYSTEM / 02</div><h1>Inside the <span class="accent">system.</span></h1><p>From the first signs of rain to a hands-free umbrella, explore the proposed AeroShield sensing cycle.</p></div>
+    <section class="simulator reveal" aria-labelledby="sim-title">
+      <div class="sim-screen" id="sim-screen">
+        <div class="sim-hud"><span><i class="pulse-dot"></i> SENSOR SIMULATOR</span><span>AS / 001</span></div>
+        <div class="sim-radar" aria-hidden="true"><div class="radar"><div class="radar-ticks"></div><div class="radar-ring ring-one"></div><div class="radar-ring ring-two"></div><div class="radar-ring ring-three"></div><div class="radar-sweep"></div></div><span data-icon="drop"></span></div>
+        <div class="sim-readout"><small>CONDITIONS</small><strong id="condition-readout">Dry weather</strong><span id="system-readout">Umbrella on standby</span></div>
+      </div>
+      <div class="sim-controls">
+        <div class="eyebrow"><span class="mini-line"></span> LIVE DEMO</div>
+        <h2 id="sim-title">Test the response.</h2>
+        <p>Choose a simulated condition to see how the concept responds.</p>
+        <div class="condition-buttons" role="group" aria-label="Weather and movement conditions">
+          <button class="condition active" data-condition="dry" aria-pressed="true">Dry weather</button>
+          <button class="condition" data-condition="rain" aria-pressed="false">Rain detected</button>
+          <button class="condition" data-condition="moving" aria-pressed="false">Moving vehicle</button>
+          <button class="condition" data-condition="wind" aria-pressed="false">High wind</button>
+        </div>
+        <div class="sim-status" aria-live="polite"><small>SYSTEM RESPONSE</small><p id="response-text">Sensors monitor conditions. The umbrella stays on standby.</p></div>
+      </div>
+    </section>
+    <section class="section compact-section">
+      <div class="section-heading reveal"><div class="eyebrow"><span class="mini-line"></span> THE PROCESS</div><h2>Sense. Predict. <span class="accent">Deploy.</span></h2></div>
+      <div class="feature-grid">
+        <article class="feature-card reveal"><div class="card-top"><span data-icon="drop"></span><small>01</small></div><h3>Sense</h3><p>Moisture and humidity sensors in the strap detect signs of rain.</p></article>
+        <article class="feature-card reveal"><div class="card-top"><span data-icon="radar"></span><small>02</small></div><h3>Predict</h3><p>The concept combines local forecasts with sensor readings and motion checks.</p></article>
+        <article class="feature-card reveal"><div class="card-top"><span data-icon="bolt"></span><small>03</small></div><h3>Deploy</h3><p>When conditions are suitable, the umbrella opens from the top of the pack.</p></article>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
